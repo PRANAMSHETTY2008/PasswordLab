@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PasswordLab - Analyze and improve your password security.">
+    <title>PasswordLab - Password Security Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">🔐</span>
+            <h2>PasswordLab</h2>
+        </div>
+
+        <nav>
+            <a href="#analyzer">Analyzer</a>
+            <a href="#security">Security</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="tagline">YOUR PERSONAL PASSWORD SECURITY TOOL</p>
+
+            <h1>
+                Test your password.
+                <span>Protect your digital life.</span>
+            </h1>
+
+            <p class="hero-description">
+                Analyze password strength, identify weaknesses,
+                and discover how to create stronger passwords.
+            </p>
+        </section>
+
+        <section class="analyzer-card" id="analyzer">
+
+            <div class="card-heading">
+                <h2>Password Analyzer</h2>
+                <p>Enter a password to begin your security analysis.</p>
+            </div>
+
+            <label for="password">Your password</label>
+
+            <div class="password-input">
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password..."
+                    autocomplete="off"
+                >
+
+                <button type="button" id="togglePassword">
+                    Show
+                </button>
+            </div>
+
+            <div class="strength-section">
+                <div class="strength-heading">
+                    <span>Password strength</span>
+                    <span id="strengthText">Not tested</span>
+                </div>
+
+                <div class="strength-bar">
+                    <div id="strengthFill"></div>
+                </div>
+
+                <p id="scoreText">Enter a password to see your score.</p>
+            </div>
+
+            <div class="security-checks" id="security">
+
+                <h3>Security Checklist</h3>
+
+                <ul>
+                    <li id="lengthCheck">✕ At least 12 characters</li>
+                    <li id="uppercaseCheck">✕ Contains uppercase letters</li>
+                    <li id="lowercaseCheck">✕ Contains lowercase letters</li>
+                    <li id="numberCheck">✕ Contains numbers</li>
+                    <li id="specialCheck">✕ Contains special characters</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section class="about-section" id="about">
+            <h2>Why PasswordLab?</h2>
+            <p>
+                PasswordLab helps you understand password security
+                and build better password habits.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 PasswordLab. Built for better password security.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
